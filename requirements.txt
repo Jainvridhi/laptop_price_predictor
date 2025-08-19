@@ -1,0 +1,14 @@
+# For the Web Application
+streamlit
+
+# For Data Science & Manipulation
+pandas
+numpy
+scikit-learn
+
+# For Machine Learning Models
+xgboost
+
+# For Data Visualization in the Notebook
+matplotlib
+seaborn
